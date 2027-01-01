@@ -106,13 +106,17 @@ let mainSiteHasBeenEntered = false;
    ========================================================= */
 
 const currentRelease = {
-    youtube: "M3rqFvkWcbE",
+    youtube: "fNXCnsTqnLw",
 
-    spotify: "https://open.spotify.com/intl-es/track/3XgR6CA7gghYrM9ZFUpCBK",
-    appleMusic: "https://music.apple.com/bo/song/el-amor-real/6813966440",
-    amazonMusic: "https://music.amazon.es/albums/B0HKDRDDL6?marketplaceId=A1RKKUPIHCS9HS&musicTerritory=ES",
-    youtubeMusic: "https://music.youtube.com/watch?v=cRRpeuW9LTo&si=7o_wupyESzgsqDTH",
-    deezer: "https://link.deezer.com/s/34Cu57hHrQNAgqAeUmsfC"
+    spotify: "https://open.spotify.com/intl-es/album/3GzvBeOCDJqpzjaTQEdE4M?si=CDnFyGyTQ9CIIK-hoehT0Q",
+
+    appleMusic: "https://music.apple.com/bo/song/la-nueva-saya/6843093495",
+
+    amazonMusic: "https://music.amazon.es/tracks/B0HTX77NQX/?ref=dm_sh_5TFCn5CAGCUCiNQ0jfOcJc0Wm",
+
+    youtubeMusic: "https://music.youtube.com/playlist?list=OLAK5uy_mcIYbSRvlje6qmtyhS2wAc18ACd6n8oK4&si=eg0m0CdQF1lK8iGJ&drli=1",
+
+    deezer: "https://link.deezer.com/s/35oRM45JqcAeG0cqSTiLa"
 };
 /* =========================================
    MEMORIA DE ENTRADA — 24 HORAS
